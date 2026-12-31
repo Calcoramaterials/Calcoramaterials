@@ -6,16 +6,16 @@ Compare calcium products for flue gas treatment, mineral processing and industri
 
 ## Product matrix
 
-| Product | Compare&nbsp;grades | What to check |
-| :--- | :--- | :--- |
-| [High-BET hydrated lime](https://www.calcoramaterials.com/products/high-specific-surface-area-calcium-hydroxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_hb40) | CAL-HB40<br>CAL-HB35 | Dry sorbent injection. Compare BET surface area and pore volume. |
-| [Industrial hydrated lime](https://www.calcoramaterials.com/products/calcium-hydroxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_ch95) | CAL-CH95<br>CAL-CH90 | Gold processing and chemical use. Check available Ca(OH)₂ and the Fe₂O₃ limit. |
-| [Mine soda lime](https://www.calcoramaterials.com/products/mine-co2-absorbent/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_co2_rc) | CAL-CO2-RC<br>CAL-CO2-BA | CO₂ absorption. Evaluate RC for refuge chambers and BA for breathing apparatus. |
-| [Activated calcium sorbent](https://www.calcoramaterials.com/products/high-activity-calcium-based-desulfurizer/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_had_s) | CAL-HAD-S<br>CAL-HAD-P | Flue gas treatment. Specify the target gases and inlet concentrations. |
-| [Dry FGD pellets](https://www.calcoramaterials.com/products/calcium-based-dry-desulfurization-sorbent/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_dfgd_cyl) | CAL-DFGD-CYL<br>CAL-DFGD-CLV | Fixed or moving beds. Compare pellet shape and pressure drop. |
-| [Quicklime](https://www.calcoramaterials.com/products/calcium-oxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_cao_85) | CAL-CAO-85<br>CAL-CAO-90 | Mining and steelmaking. Check the CaO assay basis and slaking time. |
-| [Reactive quicklime powder](https://www.calcoramaterials.com/products/high-activity-calcium-oxide-powder/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_hao_200) | CAL-HAO-200<br>CAL-HAO-400 | Aerated concrete and flue gas treatment. Compare reactivity at the same test time. |
-| [Limestone powder](https://www.calcoramaterials.com/products/limestone-powder/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_lsp_325) | CAL-LSP-325<br>CAL-LSP-UF | Wet scrubbing and fillers. Specify the particle size distribution. |
+| Product&nbsp;grades | What to check |
+| :--- | :--- |
+| [High-BET hydrated lime](https://www.calcoramaterials.com/products/high-specific-surface-area-calcium-hydroxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_hb40)<br>CAL-HB40 · CAL-HB35 | Dry sorbent injection. Compare BET surface area and pore volume. |
+| [Industrial hydrated lime](https://www.calcoramaterials.com/products/calcium-hydroxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_ch95)<br>CAL-CH95 · CAL-CH90 | Gold processing and chemical use. Check available Ca(OH)₂ and the Fe₂O₃ limit. |
+| [Mine soda lime](https://www.calcoramaterials.com/products/mine-co2-absorbent/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_co2_rc)<br>CAL-CO2-RC · CAL-CO2-BA | CO₂ absorption. Evaluate RC for refuge chambers and BA for breathing apparatus. |
+| [Activated calcium sorbent](https://www.calcoramaterials.com/products/high-activity-calcium-based-desulfurizer/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_had_s)<br>CAL-HAD-S · CAL-HAD-P | Flue gas treatment. Specify the target gases and inlet concentrations. |
+| [Dry FGD pellets](https://www.calcoramaterials.com/products/calcium-based-dry-desulfurization-sorbent/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_dfgd_cyl)<br>CAL-DFGD-CYL · CAL-DFGD-CLV | Fixed or moving beds. Compare pellet shape and pressure drop. |
+| [Quicklime](https://www.calcoramaterials.com/products/calcium-oxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_cao_85)<br>CAL-CAO-85 · CAL-CAO-90 | Mining and steelmaking. Check the CaO assay basis and slaking time. |
+| [Reactive quicklime powder](https://www.calcoramaterials.com/products/high-activity-calcium-oxide-powder/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_hao_200)<br>CAL-HAO-200 · CAL-HAO-400 | Aerated concrete and flue gas treatment. Compare reactivity at the same test time. |
+| [Limestone powder](https://www.calcoramaterials.com/products/limestone-powder/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_lsp_325)<br>CAL-LSP-325 · CAL-LSP-UF | Wet scrubbing and fillers. Specify the particle size distribution. |
 
 For mine soda lime, confirm the exact equipment model and the manufacturer’s acceptance criteria before selecting a grade.
 
