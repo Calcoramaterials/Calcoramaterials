@@ -6,7 +6,7 @@ Compare calcium products for flue gas treatment, mineral processing and industri
 
 ## Product matrix
 
-| Product | Grades | What to check |
+| Product | Compare&nbsp;grades | What to check |
 | :--- | :--- | :--- |
 | [High-BET hydrated lime](https://www.calcoramaterials.com/products/high-specific-surface-area-calcium-hydroxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_hb40) | CAL-HB40<br>CAL-HB35 | Dry sorbent injection. Compare BET surface area and pore volume. |
 | [Industrial hydrated lime](https://www.calcoramaterials.com/products/calcium-hydroxide/?utm_source=github&utm_medium=referral&utm_campaign=profile_readme&utm_content=cal_ch95) | CAL-CH95<br>CAL-CH90 | Gold processing and chemical use. Check available Ca(OH)₂ and the Fe₂O₃ limit. |
